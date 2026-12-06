@@ -1,0 +1,322 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>BIO-03: Wearable Thermal Calibration</h2>
+
+<hr>
+
+<h2>6. Study Limitations</h2>
+
+<ul>
+    <li>
+        The analysis was based on the available dataset
+        and its recorded measurements.
+    </li>
+    <li>
+        Bias correction addresses systematic measurement
+        differences but does not eliminate all measurement errors.
+    </li>
+    <li>
+        The results do not independently establish
+        clinical accuracy or suitability.
+    </li>
+    <li>
+        Further testing with additional participants and
+        controlled conditions is recommended.
+    </li>
+</ul>
+
+<hr>
+
+<h2>5. Conclusion</h2>
+
+<p>
+    The BIO-03 analysis demonstrated that applying bias
+    correction improved the performance of both the
+    infrared and internal thermistor sensors.
+    The decrease in MAE and RMSE indicates that the
+    corrected readings were closer to the esophageal
+    reference temperature.
+</p>
+
+<p>
+    The infrared sensor achieved a corrected MAE of
+    0.441129 °C, while the internal thermistor achieved
+    a corrected MAE of 0.593455 °C. Both sensors also
+    showed corrected bias values close to zero.
+</p>
+
+<p>
+    Overall, bias correction was effective in reducing
+    systematic measurement errors in the analyzed dataset.
+    However, further validation is necessary before
+    considering these sensors suitable for clinical use.
+</p>
+
+<h2>4. Key Research Findings</h2>
+
+<ul>
+    <li>
+        Both sensors initially showed negative bias,
+        meaning their readings were generally lower
+        than the esophageal reference.
+    </li>
+    <li>
+        Bias correction reduced the MAE of the infrared
+        sensor from 0.785980 °C to 0.441129 °C.
+    </li>
+    <li>
+        Bias correction reduced the MAE of the internal
+        thermistor from 1.427220 °C to 0.593455 °C.
+    </li>
+    <li>
+        Both sensors achieved corrected bias values
+        close to zero.
+    </li>
+    <li>
+        The analysis used 119,016 valid data pairs
+        for each sensor.
+    </li>
+</ul>
+
+<h3>Sensor Performance Before and After Calibration</h3>
+
+<p>
+    The following table compares the performance of both
+    sensors before and after applying bias correction.
+    The evaluation used 119,016 valid data pairs for each sensor.
+</p>
+
+<table border="1" cellpadding="10" cellspacing="0" width="100%">
+    <tr>
+        <th>Performance Metric</th>
+        <th>Infrared Sensor</th>
+        <th>Internal Thermistor</th>
+    </tr>
+    <tr>
+        <td>Original MAE (°C)</td>
+        <td>0.785980</td>
+        <td>1.427220</td>
+    </tr>
+    <tr>
+        <td>Corrected MAE (°C)</td>
+        <td>0.441129</td>
+        <td>0.593455</td>
+    </tr>
+    <tr>
+        <td>Original RMSE (°C)</td>
+        <td>0.978221</td>
+        <td>1.621101</td>
+    </tr>
+    <tr>
+        <td>Corrected RMSE (°C)</td>
+        <td>0.597314</td>
+        <td>0.772265</td>
+    </tr>
+    <tr>
+        <td>Original Bias (°C)</td>
+        <td>-0.774683</td>
+        <td>-1.425333</td>
+    </tr>
+    <tr>
+        <td>Corrected Bias (°C)</td>
+        <td>0.000000</td>
+        <td>0.000000</td>
+    </tr>
+</table>
+
+<h3>Interpretation of Results</h3>
+
+<p>
+    The results show that bias correction improved the
+    performance of both sensors. Their MAE and RMSE values
+    decreased, indicating that their readings became closer
+    to the esophageal reference temperature.
+</p>
+
+<p>
+    The corrected bias values were nearly zero for both
+    sensors, showing that the systematic differences were
+    substantially reduced after calibration.
+</p>
+
+<hr>
+
+<h2>3. Statistical Results</h2>
+
+<h3>Sensor Calibration Corrections</h3>
+
+<ul>
+    <li>Infrared Sensor: +0.774683 °C</li>
+    <li>Internal Thermistor: +1.425333 °C</li>
+</ul>
+
+<p>
+    These correction values were obtained from the calibration
+    analysis to reduce the differences between the wearable
+    sensor readings and the esophageal reference temperature.
+</p>
+
+<hr>
+
+<h2>4. Research Findings and Interpretation</h2>
+
+<h3>4.1 Descriptive Statistics</h3>
+
+<p>
+    The descriptive statistics summarize the temperature
+    readings collected from the esophageal reference,
+    infrared sensor, and internal thermistor. These
+    measurements help describe the overall distribution
+    and variation of the recorded temperatures.
+</p>
+
+<h3>4.2 Sensor Calibration Results</h3>
+
+<p>
+    The calibration analysis showed that both wearable
+    sensors initially underestimated the esophageal
+    reference temperature. The infrared sensor had an
+    average bias of -0.774683 °C, while the internal
+    thermistor had an average bias of -1.425333 °C.
+</p>
+
+<p>
+    Fixed bias corrections were applied to improve
+    sensor accuracy. A correction of +0.774683 °C was
+    added to the infrared readings, while +1.425333 °C
+    was added to the internal thermistor readings.
+</p>
+
+<h4>Original Sensor Performance and Applied Corrections</h4>
+
+<table border="1" cellpadding="8" cellspacing="0"
+       style="border-collapse: collapse; width: 100%;">
+    <tr>
+        <th>Sensor</th>
+        <th>Valid Pairs</th>
+        <th>Original MAE</th>
+        <th>Original RMSE</th>
+        <th>Original Bias</th>
+        <th>Correction Added</th>
+    </tr>
+    <tr>
+        <td>Infrared</td>
+        <td>119,016</td>
+        <td>0.785980 °C</td>
+        <td>0.978221 °C</td>
+        <td>-0.774683 °C</td>
+        <td>+0.774683 °C</td>
+    </tr>
+    <tr>
+        <td>Internal Thermistor</td>
+        <td>119,016</td>
+        <td>1.427220 °C</td>
+        <td>1.621101 °C</td>
+        <td>-1.425333 °C</td>
+        <td>+1.425333 °C</td>
+    </tr>
+</table>
+
+<p>
+    The results show that both sensors improved after
+    applying the fixed bias corrections. The infrared
+    sensor achieved a corrected MAE of 0.441129 °C,
+    while the internal thermistor achieved 0.593455 °C.
+    Therefore, the infrared sensor had the lower
+    corrected MAE in this analysis.
+</p>
+
+<p>
+    Note: These correction results were evaluated using
+    the same dataset used to calculate the corrections.
+    They represent in-sample performance.
+</p>
+
+<h3>4.3 Sensor Performance</h3>
+
+<p>
+    The graphs provide a visual comparison of sensor
+    agreement, correlation, and measurement errors.
+    They help identify how closely each sensor follows
+    the reference temperature under different conditions.
+</p>
+
+<p>
+	Welcome to the BIO-03 research dashboard.
+	This page presents the temperature comparison
+	and sensor error progression of the wearable
+	earbud-type thermometer.
+</p>
+
+<hr>
+
+<h3>1. Temperature Progression Animation</h3>
+
+<p>
+	This animation compares the esophageal reference
+	temperature with the infrared and internal thermistor
+	sensor readings over time.
+</p>
+
+<iframe
+	src="{{ url_for('static', filename='animations/temperature_progression.html') }}"
+	width="100%"
+	height="600"
+	style="border: 1px solid #ccc; border-radius: 8px;"
+	title="Temperature Progression Animation">
+</iframe>
+
+<hr>
+
+<h3>2. Sensor Error Progression Animation</h3>
+
+<p>
+	This animation shows the difference between the
+	sensor readings and the esophageal reference temperature.
+</p>
+
+<iframe
+	src="{{ url_for('static', filename='animations/sensor_error_progression.html') }}"
+	width="100%"
+	height="600"
+	style="border: 1px solid #ccc; border-radius: 8px;"
+	title="Sensor Error Progression Animation">
+</iframe>
+
+<hr>
+
+<h2>3. Static Graphs and Data Visualization</h2>
+
+<p>
+    The following graphs present the statistical
+    comparison and performance evaluation of the
+    wearable temperature sensors.
+</p>
+
+<h3>3.1 Temperature Comparison Over Time</h3>
+<img src="{{ url_for('static', filename='graphs/temperature_comparison_over_time.png') }}"
+     width="100%" alt="Temperature Comparison Over Time">
+
+<h3>3.2 Sensor Error Boxplot</h3>
+<img src="{{ url_for('static', filename='graphs/sensor_error_boxplot.png') }}"
+     width="100%" alt="Sensor Error Boxplot">
+
+<h3>3.3 Mean Absolute Error by Temperature</h3>
+<img src="{{ url_for('static', filename='graphs/mae_by_temperature.png') }}"
+     width="100%" alt="MAE by Temperature">
+
+<h3>3.4 Mean Absolute Error by Phase</h3>
+<img src="{{ url_for('static', filename='graphs/mae_by_phase.png') }}"
+     width="100%" alt="MAE by Phase">
+
+<h3>3.5 Correlation by Condition</h3>
+<img src="{{ url_for('static', filename='graphs/correlation_by_condition.png') }}"
+     width="100%" alt="Correlation by Condition">
+
+<h3>3.6 Agreement Scatter Plot</h3>
+<img src="{{ url_for('static', filename='graphs/agreement_scatter_plot.png') }}"
+     width="100%" alt="Agreement Scatter Plot">
+
+{% endblock %}
